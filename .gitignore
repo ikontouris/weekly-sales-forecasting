@@ -10,8 +10,6 @@ __pycache__/
 *.keras
 *.pkl
 
-# Private commercial data
-data/
 
 # Environment variables
 .env
